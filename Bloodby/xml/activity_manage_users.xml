@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F6FA"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BLOODBY ADMIN"
+        android:textColor="#D93653"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Users"
+        android:textColor="#20232A"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:paddingBottom="12dp"/>
+
+    <!-- User Count -->
+    <TextView
+        android:id="@+id/userCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total registered users: 0"
+        android:textColor="#555555"
+        android:textSize="15sp"
+        android:paddingBottom="12dp"/>
+
+    <!-- Search Users -->
+    <EditText
+        android:id="@+id/searchUsers"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="12dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Search by name, mobile or email"
+        android:padding="12dp"
+        android:singleLine="true"
+        android:inputType="text"/>
+
+    <!-- Loading -->
+    <ProgressBar
+        android:id="@+id/usersProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"/>
+
+    <!-- Empty Message -->
+    <TextView
+        android:id="@+id/emptyUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No registered users found."
+        android:textColor="#777777"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="20dp"
+        android:visibility="gone"/>
+
+    <!-- Registered Users -->
+    <ListView
+        android:id="@+id/usersList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#DDDDDD"
+        android:dividerHeight="8dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>

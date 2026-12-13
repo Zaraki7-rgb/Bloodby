@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="30dp">
+
+        <!-- ================= TOP BAR ================= -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:padding="10dp"
+                android:src="@drawable/signin_back_arrow"
+                android:contentDescription="Back"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:id="@+id/tvEditProfileTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Edit Profile"
+                android:textColor="#172B4D"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginEnd="44dp"/>
+
+        </LinearLayout>
+
+        <!-- ================= PROFILE PHOTO ================= -->
+
+        <FrameLayout
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp">
+
+            <ImageView
+                android:id="@+id/ivEditProfilePhoto"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center"
+                android:src="@drawable/person_outline"
+                android:scaleType="centerCrop"
+                android:background="@drawable/profile_donor_circle_icon"
+                android:padding="12dp"
+                android:contentDescription="Profile Photo"/>
+
+            <!-- Camera Button -->
+
+            <ImageView
+                android:id="@+id/btnChangePhoto"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="2dp"
+                android:layout_marginBottom="2dp"
+                android:padding="9dp"
+                android:src="@drawable/ic_camera"
+                android:background="@drawable/camera_circle"
+                android:contentDescription="Change Photo"
+                android:clickable="true"
+                android:focusable="true"/>
+
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvChangePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Change Photo"
+            android:textColor="#EF233C"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update your BloodBy profile information"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- ================= FULL NAME ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Enter your full name"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:inputType="textPersonName"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= MOBILE ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mobile Number"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etMobile"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Enter 10-digit mobile number"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= DATE OF BIRTH ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Date of Birth"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etDob"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Select date of birth"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:focusable="false"
+            android:clickable="true"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= BLOOD GROUP ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Blood Group"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerBloodGroup"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/edittext_border"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= STATE ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="State"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etState"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Enter state"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:inputType="textCapWords"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= DISTRICT ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="District"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etDistrict"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Enter district"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:inputType="textCapWords"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ================= PINCODE ================= -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pincode"
+            android:textColor="#172B4D"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp"/>
+
+        <EditText
+            android:id="@+id/etPincode"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Enter 6-digit pincode"
+            android:textColor="#172B4D"
+            android:textColorHint="#999999"
+            android:textSize="15sp"
+            android:inputType="number"
+            android:maxLength="6"
+            android:singleLine="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_border"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- ================= SAVE BUTTON ================= -->
+
+        <Button
+            android:id="@+id/btnSaveChanges"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Save Changes"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:background="@drawable/signin_primary_button"
+            android:elevation="3dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your information is securely updated in BloodBy"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="14dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

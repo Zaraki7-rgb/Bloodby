@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FAFAFA"
+    android:padding="24dp">
+
+    <!-- Logo -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@drawable/blood_donation"
+        android:scaleType="centerInside"
+        android:contentDescription="BloodBy logo" />
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="BloodBy"
+        android:textColor="#102A43"
+        android:textSize="38sp"
+        android:textStyle="bold" />
+
+    <!-- Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="One Donation,One Connection,One Life."
+        android:textColor="#667085"
+        android:textSize="15sp"
+        android:gravity="center" />
+
+    <!-- Small Red Line -->
+    <View
+        android:layout_width="55dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="22dp"
+        android:background="#E53935" />
+
+</LinearLayout>

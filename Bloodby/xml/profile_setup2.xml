@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="30dp">
+
+        <!-- ================= TOP BAR ================= -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:padding="5dp"
+                android:src="@drawable/profile_setup2_backarrow"
+                android:contentDescription="Back" />
+
+        </LinearLayout>
+
+
+        <!-- ================= HEADER ================= -->
+
+        <TextView
+            android:id="@+id/tvProfileSetup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile Setup"
+            android:textColor="#111111"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+
+        <!-- ================= DESCRIPTION ================= -->
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="2dp"
+            android:text="Almost done :) For set your profile, fillup below&#10;information. It’s easy, Just 3 easy steps."
+            android:textColor="#222222"
+            android:textSize="14sp" />
+
+
+        <!-- ================= DIVIDER ================= -->
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:background="#EEEEEE" />
+
+
+        <!-- ================= PROFILE ICON ================= -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/profile_setup2_profilecircle">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/profile_setup2_personoutline"
+                    android:contentDescription="Profile" />
+
+            </FrameLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Personal Information"
+                android:textColor="#111111"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+
+        <!-- ================= NAME ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Your Name"
+            android:textColor="#111111"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/profile_setup2_inputfield"
+            android:hint="Enter your name"
+            android:inputType="textPersonName"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#999999"
+            android:textSize="13sp" />
+
+
+        <!-- ================= MOBILE NUMBER ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Mobile Number"
+            android:textColor="#111111"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etMobile"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/profile_setup2_inputfield"
+            android:hint="Enter mobile number"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#999999"
+            android:textSize="13sp" />
+
+
+        <!-- ================= BLOOD GROUP ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Select Group"
+            android:textColor="#111111"
+            android:textSize="14sp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/actBloodGroup"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/profile_setup2_dropdown_field"
+            android:completionThreshold="1"
+            android:drawableEnd="@drawable/profile_setup2_dropdownarrow"
+            android:hint="Select blood group"
+            android:inputType="none"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#999999"
+            android:textSize="13sp" />
+
+
+        <!-- ================= COUNTRY ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Country"
+            android:textColor="#111111"
+            android:textSize="14sp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/actCountry"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/profile_setup2_dropdown_field"
+            android:completionThreshold="1"
+            android:drawableEnd="@drawable/profile_setup2_dropdownarrow"
+            android:hint="Select country"
+            android:inputType="none"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#999999"
+            android:textSize="13sp" />
+
+
+        <!-- ================= CITY ================= -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="City"
+            android:textColor="#111111"
+            android:textSize="14sp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/actCity"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/profile_setup2_dropdown_field"
+            android:completionThreshold="1"
+            android:drawableEnd="@drawable/profile_setup2_dropdownarrow"
+            android:hint="Select city"
+            android:inputType="none"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="#222222"
+            android:textColorHint="#999999"
+            android:textSize="13sp" />
+
+
+        <!-- ================= NEXT BUTTON ================= -->
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/profile_setup2_nextbutton"
+            android:gravity="center"
+            android:text="Next"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="normal" />
+
+    </LinearLayout>
+
+</ScrollView>

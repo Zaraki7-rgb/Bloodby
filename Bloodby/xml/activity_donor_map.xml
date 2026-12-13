@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF9F9">
+
+    <!-- Google Map -->
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Map header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="top"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/btnMapBack"
+            android:layout_width="40dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textSize="32sp"
+            android:textColor="#D90022"
+            android:contentDescription="Back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Nearby Donors"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#222222" />
+    </LinearLayout>
+
+    <!-- Donor count -->
+    <TextView
+        android:id="@+id/tvMapDonorCount"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_gravity="top"
+        android:layout_marginTop="56dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:background="#FFFFFF"
+        android:elevation="3dp"
+        android:text="Loading donors..."
+        android:textColor="#D90022"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <!-- Full-screen dim overlay -->
+    <LinearLayout
+        android:id="@+id/donorProfilePopup"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="22dp"
+        android:background="#99000000"
+        android:elevation="12dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Center profile card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:background="@drawable/donor_map_popup_bg"
+            android:elevation="8dp">
+
+            <!-- Large donor photo -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="220dp">
+
+                <ImageView
+                    android:id="@+id/imgMapDonorProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@android:drawable/ic_menu_myplaces"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Donor profile photo"
+                    android:background="#FCEBEC" />
+
+                <!-- Close button -->
+                <TextView
+                    android:id="@+id/btnCloseDonorPopup"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="8dp"
+                    android:gravity="center"
+                    android:text="×"
+                    android:textSize="26sp"
+                    android:textColor="#222222"
+                    android:background="#FFFFFF"
+                    android:elevation="3dp"
+                    android:contentDescription="Close profile"
+                    android:clickable="true"
+                    android:focusable="true" />
+            </FrameLayout>
+
+            <!-- Donor name -->
+            <TextView
+                android:id="@+id/tvMapDonorName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Donor Name"
+                android:textColor="#171717"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <!-- Donor age -->
+            <TextView
+                android:id="@+id/tvMapDonorAge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Age 24"
+                android:textColor="#777777"
+                android:textSize="14sp" />
+
+            <!-- Blood group -->
+            <TextView
+                android:id="@+id/tvMapDonorBloodGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Blood group: O+"
+                android:textColor="#D90022"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Availability -->
+            <TextView
+                android:id="@+id/tvMapDonorStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Availability: Available"
+                android:textColor="#168447"
+                android:textSize="13sp" />
+
+            <!-- Short description -->
+            <TextView
+                android:id="@+id/tvMapDonorBio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="A BloodBy community donor."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp" />
+
+            <!-- Actions -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnSendDonorRequest"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="2"
+                    android:layout_marginEnd="8dp"
+                    android:text="Send Request"
+                    android:textAllCaps="false"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#2864C8" />
+
+                <Button
+                    android:id="@+id/btnPassDonor"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_weight="1"
+                    android:text="Pass"
+                    android:textAllCaps="false"
+                    android:textSize="14sp"
+                    android:textColor="#555555"
+                    android:backgroundTint="#F2F2F2" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</FrameLayout>

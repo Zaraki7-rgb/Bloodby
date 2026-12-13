@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <!-- Top-left soft pink decoration -->
+    <View
+        android:layout_width="190dp"
+        android:layout_height="240dp"
+        android:layout_gravity="top|start"
+        android:background="@drawable/splash1_bg_top_pink" />
+
+    <!-- Bottom-right soft pink decoration -->
+    <View
+        android:layout_width="210dp"
+        android:layout_height="250dp"
+        android:layout_gravity="bottom|end"
+        android:background="@drawable/splash1_bg_bottom_pink" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <!-- Heart / Blood logo -->
+        <FrameLayout
+            android:layout_width="150dp"
+            android:layout_height="150dp">
+
+            <!-- Heart shape -->
+            <ImageView
+                android:layout_width="140dp"
+                android:layout_height="140dp"
+                android:layout_gravity="center"
+                android:src="@drawable/splash_ic_heart"
+                android:contentDescription="BloodBy logo" />
+
+            <!-- Blood drop -->
+            <ImageView
+                android:layout_width="65dp"
+                android:layout_height="80dp"
+                android:layout_gravity="center"
+                android:src="@drawable/splash1_ic_blood_drop"
+                android:contentDescription="Blood drop" />
+
+        </FrameLayout>
+
+        <!-- BloodBy -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Blood"
+                android:textColor="#062446"
+                android:textSize="42sp"
+                android:textStyle="bold"
+                android:fontFamily="sans" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="By"
+                android:textColor="#E32935"
+                android:textSize="42sp"
+                android:textStyle="bold"
+                android:fontFamily="sans" />
+
+        </LinearLayout>
+
+        <!-- Tagline -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="One Donation One Connection One Life"
+            android:textColor="#454545"
+            android:textSize="15sp"
+            android:fontFamily="sans" />
+
+    </LinearLayout>
+
+</FrameLayout>
