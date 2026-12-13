@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main white background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Large red curved shape on RIGHT -->
+    <item
+        android:width="230dp"
+        android:height="500dp"
+        android:gravity="top|right"
+        android:right="-170dp"
+        android:top="70dp">
+
+        <shape android:shape="oval">
+            <solid android:color="#FFF0F2" />
+        </shape>
+
+    </item>
+
+    <!-- Strong red accent on RIGHT -->
+    <item
+        android:width="150dp"
+        android:height="330dp"
+        android:gravity="top|right"
+        android:right="-115dp"
+        android:top="150dp">
+
+        <shape android:shape="oval">
+            <solid android:color="#EF233C" />
+        </shape>
+
+    </item>
+
+    <!-- Small red accent on LEFT -->
+    <item
+        android:width="90dp"
+        android:height="220dp"
+        android:gravity="bottom|left"
+        android:left="-65dp"
+        android:bottom="180dp">
+
+        <shape android:shape="oval">
+            <solid android:color="#FFE5E9" />
+        </shape>
+
+    </item>
+
+    <!-- Small red accent -->
+    <item
+        android:width="45dp"
+        android:height="120dp"
+        android:gravity="bottom|left"
+        android:left="-30dp"
+        android:bottom="220dp">
+
+        <shape android:shape="oval">
+            <solid android:color="#EF233C" />
+        </shape>
+
+    </item>
+
+</layer-list>
